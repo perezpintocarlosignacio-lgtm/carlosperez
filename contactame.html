@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="css/estilo.css">
+    <link rel="icon" href="img/icono.ico">
+    <title>Carlos Pérez | Contáctame</title>
+</head>
+<body>
+
+    <header>
+        <h1>Carlos Pérez</h1>
+        <p class="subtitulo">Estudiante · Fotógrafo</p>
+        <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+        <nav id="navMenu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="acercademi.html">Acerca de mí</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contactame.html" class="activo">Contáctame</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="main-conteiner">
+            <!-- SOLO REDES SOCIALES -->
+            <div class="tarjeta" style="text-align: center;">
+                <h2>Redes Sociales</h2>
+                <p>¡Sígueme en mis redes sociales!</p>
+                
+                <div class="iconos-social" style="justify-content: center; margin-top: 30px;">
+                    <a href="https://www.instagram.com/carlospp_24" class="social-icon" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@carlos.perez.224?_r=1&_t=ZS-94TKatXN2RB" class="social-icon" target="_blank">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=100041924462345" class="social-icon" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            
+            <div class="tarjeta-oscura">
+                <h2>¡Hablemos!</h2>
+                <p>Puedes contactarme por mis redes sociales</p>
+            </div>
+        </div>
+    </div>
+
+        <footer>
+        <p>© 2026 Carlos Ignacio Pérez Pinto</p>
+        <p>Mtro: TSU David Fernando Chi Haas</p>
+        <p>TICS IV – ADA 2</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.getElementById("navMenu");
+            navMenu.classList.toggle("responsive");
+        }
+    </script>
+</body>
+</html>

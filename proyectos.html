@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="css/estilo.css">
+    <link rel="icon" href="img\icono.ico">
+
+    <title>Carlos Pérez | Proyectos</title>
+</head>
+<body>
+
+    <header>
+        <h1>Carlos Pérez</h1>
+        <p class="subtitulo">Estudiante· Fotógrafo</p>
+        <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+        <nav id="navMenu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="acercademi.html">Acerca de mí</a></li>
+                <li><a href="proyectos.html" class="activo">Proyectos</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contactame.html">Contáctame</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="main-conteiner">
+            <div class="tarjeta">
+                <h2>Proyectos actuales 📸</h2>
+                <p>En este momento, uno de mis proyectos principales es la <strong>fotografía</strong>. Me ha gustado los últimos años y mis papás me regalaron una cámara en Navidad.</p>
+                <p>En la sección de Galería podrás observar algunas fotos que he tomado.</p>
+            </div>
+            
+            <div class="tarjeta">
+                <h2>Pasatiempos</h2>
+                <ul class="lista-intereses">
+                    <li>🎮 Videojuegos</li>
+                    <li>🔧 Desarmar cosas</li>
+                    <li>🎵 Música (todo género)</li>
+                    <li>🚗 Hot Wheels</li>
+                    <li>🕷️ Spider-Man</li>
+                    <li>📱 Páginas web</li>
+                </ul>
+            </div>
+            
+            <div class="tarjeta">
+                <h2>Proyectos electrónicos</h2>
+                <p>Me gusta la creación de cosas electrónicas. Algunos me salen, otros no, pero como vaya creciendo lo haré mejor. ¡Lo importante es intentarlo!</p>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="tarjeta-oscura">
+                <h2>Próximos proyectos</h2>
+                <p>Como proximos proyectos espero terminar la prepa, al igual que seguir tomando fotos ya que me apaciona mucho y pues espero ser un buen fotografo, igual empezar mi carrera bien y pues terminarla para ya hacer y trabajar de lo que me gusta </p>
+            </div>
+        </div>
+    </div>
+
+      <footer>
+        <p>© 2026 Carlos Ignacio Pérez Pinto</p>
+        <p>Mtro: TSU David Fernando Chi Haas</p>
+        <p>TICS IV – ADA 2</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.getElementById("navMenu");
+            navMenu.classList.toggle("responsive");
+        }
+    </script>
+</body>
+</html>

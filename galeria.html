@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="css/estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" href="img/icono.ico">
+    <title>Carlos Pérez | Galería</title>
+</head>
+<body>
+
+    <header>
+        <h1>Carlos Pérez</h1>
+        <p class="subtitulo">Estudiante · Fotógrafo</p>
+        <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+        <nav id="navMenu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="acercademi.html">Acerca de mí</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="galeria.html" class="activo">Galería</a></li>
+                <li><a href="contactame.html">Contáctame</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="main-conteiner">
+            <div class="tarjeta">
+                <h2>Mi galería de fotos 📷</h2>
+                <p>Estas son algunas de las fotos que he tomado con mi cámara, hay de todo: amigos, lugares que visito y mis prácticas de fotografía.</p>
+            </div>
+
+            <!--  MIS AMIGOS  -->
+            <div class="tarjeta">
+                <h2>Mis Amigos</h2>
+                <p>Estos son mis amigos y compañeros de clase, los quiero un montón a todos.</p>
+                
+                <div class="galeria-grid">
+                    <div class="galeria-item">
+                        <img src="img/imagen2.jpeg" alt="Con mis amigos del Cobay">
+                        <p class="pie-foto">Con mis amigos</p>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="img/imagen7.jpeg" alt=" amigos ">
+                        <p class="pie-foto">amigos</p>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="img/imagen8.jpeg" alt="amigos">
+                        <p class="pie-foto">amigos</p>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="img/imagen6.jpeg" alt="Mi pareja">
+                        <p class="pie-foto">mi pareja</p>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="img/imagen1.jpeg" alt="Mi pareja">
+                        <p class="pie-foto">mi pareja</p>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="img/imagen13.jpeg" alt="mi novia">
+                        <p class="pie-foto">mi novia</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LUGARES  -->
+            <div class="tarjeta">
+                <h2>📍 Lugares</h2>
+                <p>Los rincones que he capturado con mi cámara.</p>
+                
+                <div class="galeria-grid">
+                    <div class="galeria-item">
+                        <img src="img/imagen16.jpeg" alt="Centro de Mérida">
+                        <p class="pie-foto">Centro de Mérida</p>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="img/imagen15.jpeg" alt="montejo">
+                        <p class="pie-foto">montejo</p>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="img/imagen17.jpeg" alt="El Cobay">
+                        <p class="pie-foto">El Cobay</p>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="img/imagen14.jpeg" alt="Atardecer en Mérida">
+                        <p class="pie-foto">Atardecer en Mérida</p>
+                    </div>
+                </div>
+            </div>
+
+            <!--  FOTOS CON MI CÁMARA  -->
+            <div class="tarjeta">
+                <h2>📸 Fotos con mi cámara</h2>
+                <p>Mis prácticas y experimentos fotográficos.</p>
+                
+                <div class="galeria-grid">
+                    <div class="galeria-item">
+                        <img src="img/imagen3.jpeg" alt="mi gatito">
+                        <p class="pie-foto">mi gatito</p>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="img/imagen5.jpeg" alt="foto  minimalista">
+                        <p class="pie-foto">foto minimalista</p>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="img/imagen9.jpeg" alt="Foto nocturna">
+                        <p class="pie-foto">Foto nocturna</p>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="img/imagen10.jpeg" alt="foto curiosa">
+                        <p class="pie-foto">foto curiosa</p>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="img/imagen4.jpeg" alt="Yo merengues">
+                        <p class="pie-foto">Yo merengues</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="tarjeta-oscura">
+                <h2>Mi cámara</h2>
+                <p><i class="fas fa-camera"></i> Cámara: Canon EOS RP</p>
+                <p><i class="fas fa-heart"></i> Favorito: Paisajes</p>
+                <p><i class="fas fa-map-marker-alt"></i> Lugares: Mérida</p>
+            </div>
+            
+            <div class="tarjeta-oscura">
+                <h2>Estadísticas</h2>
+                <p>📸 Fotos tomadas: Muchas</p>
+                <p>🏆 Mejor foto: Atardecer</p>
+                <p>🔧 En aprendizaje: Retratos</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX  -->
+    <div id="lightbox" class="lightbox" onclick="cerrarLightbox()">
+        <span class="cerrar">&times;</span>
+        <img class="lightbox-contenido" id="lightbox-img">
+        <div id="lightbox-caption"></div>
+    </div>
+
+       <footer>
+        <p>© 2026 Carlos Ignacio Pérez Pinto</p>
+        <p>Mtro: TSU David Fernando Chi Haas</p>
+        <p>TICS IV – ADA 2</p>
+    </footer>
+    <script>
+        function toggleMenu() {
+            const navMenu = document.getElementById("navMenu");
+            navMenu.classList.toggle("responsive");
+        }
+
+        // ===== LIGHTBOX =====
+        document.querySelectorAll('.galeria-item img').forEach(img => {
+            img.addEventListener('click', function(e) {
+                e.stopPropagation();
+                document.getElementById('lightbox').style.display = 'flex';
+                document.getElementById('lightbox-img').src = this.src;
+                document.getElementById('lightbox-caption').innerHTML = this.alt;
+            });
+        });
+
+        function cerrarLightbox() {
+            document.getElementById('lightbox').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

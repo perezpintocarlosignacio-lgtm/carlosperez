@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="css/estilo.css">
+    <title>Carlos Pérez | Inicio</title>
+</head>
+<body>
+
+    <header>
+        <h1>Carlos Pérez</h1>
+        <p class="subtitulo">Estudiante · Fotógrafo</p>
+        <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+        <nav id="navMenu">
+            <ul>
+                <li><a href="index.html" class="activo">Inicio</a></li>
+                <li><a href="acercademi.html">Acerca de mí</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contactame.html">Contáctame</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+<section class="banner-fijo">
+        <img src="img/banner1.jpg" alt="Banner principal">
+    </section>
+
+    <div class="container">
+        <div class="main-conteiner">
+            <div class="tarjeta">
+                <h2>¡Bienvenido a mi pagina web!</h2>
+                <p>Hola, me llamo <strong>Carlos Pérez</strong> y estás en mi página web personal. Aquí podrás conocerme mejor, ver mis proyectos y algunas de mis fotografías.</p>
+                <p>Soy estudiante del <strong>Cobay Santa Rosa</strong> en la capacitación de TICS. Esta página es parte de mi proyecto escolar, pero durante un tiempo espero seguir creciendo y mejorando mi pagina.</p>
+            </div>
+            
+            <div class="tarjeta">
+                <h2>¿Qué encontrarás aquí?</h2>
+                <ul style="margin-left: 20px;">
+                    <li>📖 Mi biografía y datos personales</li>
+                    <li>📸 Mis proyectos de fotografía</li>
+                    <li>🎮 Mis pasatiempos favoritos</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="tarjeta-oscura">
+                <h2>Datos rápidos</h2>
+                <p>📍 Mérida, Yucatán</p>
+                <p>📸 Fotógrafo</p>
+                <p>🎮 Gamer</p>
+                <p>🕷️ Fan de Spider-Man</p>
+            </div>
+            
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Carlos Ignacio Pérez Pinto</p>
+        <p>Mtro: TSU David Fernando Chi Haas</p>
+        <p>TICS IV – ADA 2</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.getElementById("navMenu");
+            navMenu.classList.toggle("responsive");
+        }
+
+
+    </script>
+
+           <!-- Automatizar el Slider, poner al final-->
+    <script>
+        document.addEventListener("DOMContentLoaded",
+         function() {
+            const slides = document.querySelector('.slides');
+            if (!slides) return;
+            let index = 0;
+            const totalSlides = document.querySelectorAll(
+                '.slide').length;
+            setInterval(() => {
+                index = (index + 1) % totalSlides;
+                slides.style.transform = `translateX(-${index * 100}%)`;
+            }, 3000);
+        });
+    </script>
+</body>
+</html>

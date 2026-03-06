@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="css/estilo.css">
+    <link rel="icon" href="img/icono.ico">
+    <title>Carlos Pérez | Acerca de mí</title>
+</head>
+<body>
+
+    <header>
+        <h1>Carlos Pérez</h1>
+        <p class="subtitulo">Estudiante · Fotógrafo</p>
+        <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+        <nav id="navMenu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="acercademi.html" class="activo">Acerca de mí</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contactame.html">Contáctame</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="main-conteiner">
+          
+            <div class="tarjeta">
+                <div class="contenedor-flex" style="display: flex; gap: 30px; align-items: flex-start; flex-wrap: wrap;">
+                    
+                   
+                    <div class="texto-section" style="flex: 2; min-width: 300px;">
+                        <h2>Acerca de mí</h2>
+                        <p>Me llamo Carlos Ignacio Pérez Pinto, nací el 24 de mayo del 2008 en Mérida, Yucatán. Tengo 17 años y soy estudiante del Cobay Santa Rosa en la capacitación de TICS.</p>
+                        <p>Soy una persona un poco diferente, pero puedo decir que me gusta la fotografía, la música y la tecnología. Desde niño me gustaba la creatividad y eso me llevó a estudiar TICS. Me gusta desarmar cosas para ver cómo funcionan, los videojuegos, y soy fan de Spider-Man.</p>
+                        <p>He aprendido mucho gracias a mis amigos, maestros y familia. Mi meta es seguir aprendiendo y mejorar cada día.</p>
+                    </div>
+                    
+                    
+                    <div class="foto-section" style="flex: 1; min-width: 200px; text-align: center;">
+                        <img src="img/imagen4.jpeg" alt="Carlos Pérez" style="width: 200px; border: 3px solid #78061E; border-radius: 5px;">
+                        <p style="margin-top: 10px;"><strong>Carlos Pérez</strong></p>
+                    </div>
+                </div>
+            </div>
+            
+          
+            <div class="tarjeta">
+                <h2>Mi personalidad</h2>
+                <p>Soy tranquilo con gustos variados. Me gusta la música (todo tipo de géneros), los videojuegos, las páginas de internet y comprar cosas que parecen inservibles pero me gustan, tambien tengo novia, muy linda por cierto pero en si, soy alguien muy tranquilo.</p>
+            </div>
+
+           
+            <div class="tarjeta">
+                <h2>Mis intereses</h2>
+                <ul style="margin-left: 20px;">
+                    <li>📸 Fotografía</li>
+                    <li>🎵 Música</li>
+                    <li>💻 Tecnología</li>
+                    <li>🎮 Videojuegos</li>
+                    <li>🔧 Desarmar cosas</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="tarjeta-oscura">
+                <h2>Datos mios</h2>
+                <p>  En unos meses ya 18 años</p>
+                <p>📍 Mérida, Yucatán</p>
+                <p>📸 Fotógrafo amateur</p>
+                <p>🎮 Gamer</p>
+                <p>🕷️ Spider-Man fan</p>
+            </div>
+        </div>
+    </div>
+
+       <footer>
+        <p>© 2026 Carlos Ignacio Pérez Pinto</p>
+        <p>Mtro: TSU David Fernando Chi Haas</p>
+        <p>TICS IV – ADA 2</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.getElementById("navMenu");
+            navMenu.classList.toggle("responsive");
+        }
+    </script>
+
+    <style>
+        @media screen and (max-width: 768px) {
+            .contenedor-flex {
+                display: flex;
+                flex-direction: column !important;
+            }
+            .contenedor-flex .texto-section {
+                order: 2 !important;
+                width: 100% !important;
+            }
+            .contenedor-flex .foto-section {
+                order: 1 !important;
+                width: 100% !important;
+                text-align: center !important;
+                margin-bottom: 20px !important;
+            }
+        }
+    </style>
+</body>
+</html>
